@@ -1,0 +1,83 @@
+- **[[Géopolitique : Constantes et changements dans l'histoire]]** #géopolitique #sommaire #référence
+	- type:: [[Ouvrage]]
+	- édition:: 3e édition
+	- éditeur:: [[Éditions Ellipses]]
+	- volume:: Plus de 1 000 pages
+	- structure:: 7 parties principales, une introduction générale et des annexes de recherche
+	- **Introduction générale**
+		- **Introduction à la méthode géopolitique**
+			- Définition du raisonnement géopolitique.
+			- Distinction avec les [[relations internationales]].
+			- Présentation de la méthode de la [[nouvelle école française]].
+	- **Première partie : Une histoire des idées géopolitiques**
+		- **Chapitre 1 : Les précurseurs et l'école allemande**
+			- Fondements de la géographie politique avec [[Friedrich Ratzel]].
+			- Étude de la *Geopolitik* de [[Karl Haushofer]].
+		- **Chapitre 2 : Les écoles anglo-saxonnes**
+			- Théorie de la puissance maritime ([[Alfred Mahan]]).
+			- Théories de la puissance continentale ([[Halford Mackinder]] et [[Nicholas Spykman]]).
+		- **Chapitre 3 : L'école française et le renouveau contemporain**
+			- Approche possibiliste de [[Paul Vidal de La Blache]].
+			- Éclipse de la discipline après 1945.
+			- Renaissance de la géopolitique à partir des années 1980.
+	- **Deuxième partie : Permanence de la carte**
+		- **Chapitre 1 : La dualité centre-périphérie**
+			- Rapports de domination et d'organisation spatiale entre cœurs politiques et marges.
+		- **Chapitre 2 : L'opposition Terre-Mer**
+			- Rivalités stratégiques historiques entre puissances continentales et puissances maritimes.
+		- **Chapitre 3 : L'enclavement et le désenclavement**
+			- Conséquences géopolitiques de l'absence d'accès à la mer et stratégies pour y remédier.
+		- **Chapitre 4 : L'insularité**
+			- Spécificités stratégiques, économiques et identitaires des États insulaires.
+		- **Chapitre 5 : Le relief et les obstacles naturels**
+			- Rôle des montagnes, des fleuves et des déserts comme frontières ou zones de refuge.
+	- **Troisième partie : Permanence des identités**
+		- **Chapitre 1 : L'ethnie et la nation**
+			- Rôle des appartenances ethniques et des constructions nationales dans la stabilité des États.
+		- **Chapitre 2 : La langue**
+			- Géopolitique des aires linguistiques, des minorités et des politiques d'influence culturelle.
+		- **Chapitre 3 : La religion**
+			- Impact historique et contemporain des grands monothéismes et des religions asiatiques sur les conflits et les alliances.
+		- **Chapitre 4 : Les représentations territoriales et civilisationnelles**
+			- Imaginaires géographiques, mythes fondateurs et frontières culturelles.
+		- **Chapitre 5 : Les catégories socio-économiques**
+			- Influence des structures sociales et des clivages économiques sur les équilibres internes.
+	- **Quatrième partie : La quête des ressources, une constante de l'Histoire**
+		- **Chapitre 1 : Les ressources agricoles et alimentaires**
+			- Enjeux liés au contrôle des terres arables et à la sécurité alimentaire.
+		- **Chapitre 2 : Les matières premières minérales et stratégiques**
+			- Rivalités autour des métaux rares et des ressources industrielles.
+		- **Chapitre 3 : La géopolitique de l'énergie**
+			- Stratégies de contrôle des hydrocarbures (pétrole, gaz) et des routes d'acheminement.
+		- **Chapitre 4 : La démographie**
+			- Poids du nombre, transitions démographiques et phénomènes migratoires dans les rapports de puissance.
+		- **Chapitre 5 : La guerre de l'eau**
+			- Tensions autour du partage des grands bassins fluviaux et des réserves hydrauliques.
+	- **Cinquième partie : Révolutions géographiques**
+		- **Chapitre 1 : Les grandes découvertes et la mondialisation des espaces**
+			- Basculement des centres de gravité mondiaux par l'ouverture des routes océaniques.
+		- **Chapitre 2 : La maîtrise de la troisième dimension**
+			- Bouleversements stratégiques induits par l'aviation et la conquête spatiale.
+	- **Sixième partie : Révolutions techniques**
+		- **Chapitre 1 : L'évolution des moyens de transport et de communication**
+			- Réduction des distances et transformation des échanges mondiaux.
+		- **Chapitre 2 : Les révolutions militaires et le fait nucléaire**
+			- Impact de l'armement moderne et de la dissuasion sur la nature des conflits.
+	- **Septième partie : L'État concurrencé**
+		- **Chapitre 1 : La crise de légitimité étatique et les acteurs transnationaux**
+			- Montée en puissance des firmes multinationales, des ONG et des réseaux financiers.
+		- **Chapitre 2 : Les menaces asymétriques**
+			- Analyse du terrorisme international et de la criminalité organisée transnationale.
+		- **Chapitre 3 : Les défis écologiques**
+			- Conséquences géopolitiques des dégradations environnementales et de la gestion des biens communs.
+		- **Chapitre 4 : Mondialisation et régionalisation**
+			- Tensions entre l'intégration économique globale et la constitution de blocs régionaux.
+	- **Conclusion et annexes**
+		- **Conclusion générale**
+			- Synthèse sur l'articulation entre déterminismes géographiques et liberté d'action politique.
+		- **Table des cartes**
+			- Liste des 112 cartes thématiques intégrées à l'ouvrage.
+		- **Bibliographie thématique**
+			- Environ 45 pages de références classées par grands thèmes.
+		- **Index**
+			- Index géographique, historique et thématique d'environ 46 pages.

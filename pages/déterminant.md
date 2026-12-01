@@ -1,0 +1,1 @@
+- [[déterminant égale à 0]]

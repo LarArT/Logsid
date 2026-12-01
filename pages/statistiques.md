@@ -9,5 +9,5 @@
   [[Regression]]
 - [[ACP]]
 - [[AFC]]
--
+- [[décomposition en valeur singulière]]
 -

@@ -543,7 +543,11 @@
 		- [[choisir un bon LLm]]
 		- [[gouvernance de L ia]]
 		- [[ia éthique]]
-	-
+		- [guide pour la visualisation de données](https://www.data-to-viz.com/) https://datavizproject.com/
+		- ## modèle du monde ou World model
+			- [présentation des modèles du monde](https://lucasmaes.me/posts/leworldmodel/)
+				- [présentation vidéo à stanford](https://youtu.be/GBd7iuJkW08?si=9Ig3oo7l33FJ91G7)
+			- [[Jepa]][article fondateur](https://arxiv.org/html/2511.08544v2)
 	- ## droit
 	  collapsed:: true
 		- [[introduction droit]]
@@ -662,7 +666,8 @@
 - [[psychologie]]
 - # Matière première
 	- [[Analyse cycle de vie]]
--
+- # Géopolitique
+	- [[géopolitique de chauprade]]
 - # ressources logsec
   collapsed:: true
 	- https://discuss.logseq.com/t/lesson-5-how-to-power-your-workflows-using-properties-and-dynamic-variables/10173?hl=fr-FR
